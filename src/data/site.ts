@@ -50,7 +50,7 @@ export const site = {
   description:
     'DeMoLiSH: Fighting Bias, Building Bridges — an innovative, multidisciplinary research project addressing hate speech and xenophobia in Greece.',
   email: siteData.site.mail || 'alkolovou@athenarc.gr',
-  url: 'https://demolish-monitoring-tool.github.io',
+  url: 'https://www.demolish.gr',
   logo: withBase('/files/path_newFont_bold.png'),
   favicon: withBase('/files/favicon_0.png'),
   facebook: 'https://www.facebook.com/profile.php?id=61555622441328',
